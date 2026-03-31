@@ -1,0 +1,17 @@
+{
+  "primaryColor": "#ff7480ff",
+  "secondaryColor": "#ff7480ff",
+  "tertiaryColor": "#ff7480ff",
+  "backgroundColor": "#a8e6cfff",
+  "surfaceColor": "#dcedc1ff",
+  "surfaceColorHover": "#ff7480ff",
+  "defaultWhite": "#000000",
+  "textColor": "#000000",
+  "arrowPrimary": "#ff7480ff",
+  "arrowSecondary": "#ff8b94ff",
+  "lastMove": "#ff7480ff",
+  "preMove": "#ff7480ff",
+  "moveIndicator": "#ff7480ff",
+  "boardDark": "#84e3c8ff",
+  "boardLight": "#ffd3b6ff"
+}
